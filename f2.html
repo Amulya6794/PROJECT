@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classic Red Heels</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: floralwhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .product-card {
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        width: 320px;
+        overflow: hidden;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .product-image {
+        width: 100%;
+        background-color: mistyrose;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-info h2 {
+        color: darkred;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .product-info p {
+        color: dimgray;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .price {
+        color: black;
+        font-weight: bold;
+        font-size: 1.2rem;
+        background-color: lightcoral;
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 8px;
+    }
+
+    .buy-btn {
+        background-color: crimson;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .buy-btn:hover {
+        background-color: firebrick;
+    }
+</style>
+</head>
+<body>
+
+<div class="product-card">
+    <div class="product-image">
+        <img src="images/f2.png" alt="Classic Red High Heels">
+    </div>
+    <div class="product-info">
+        <h2>Classic Red High Heels</h2>
+        <p>Make a bold statement with these glossy red heels featuring a sleek pointed toe and slender white stiletto heels. Perfect for parties, evening outings, or special events.</p>
+        <div class="price">₹3,999</div>
+        <br><br>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+</div>
+
+</body>
+</html>
